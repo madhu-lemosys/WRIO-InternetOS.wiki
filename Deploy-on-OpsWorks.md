@@ -1,4 +1,4 @@
-# How This Works
+## How This Works
 
 As we are using Travis for code validation, we will configure our travis build to deploy code after successful build completion on AWS OpsWorks. The process looks something like this:
 
@@ -6,7 +6,7 @@ As we are using Travis for code validation, we will configure our travis build t
 
 To make this process work, we need to first create a new APP on OpsWorks. After creation of APP, we need to configure Travis to deploy application code on this recently created APP on OpsWorks.
 
-# Create New App on OpsWorks
+## Create New App on OpsWorks
 
 To create new APP on OpsWorks, go to [OpsWorks Console](https://console.aws.amazon.com/opsworks/), then Stack -> Apps -> +App (create new app)
 
@@ -20,7 +20,7 @@ Configuration of App should look something like below for a node.js app:
 
 After creation of new App, you can get OpsWorks ID which is required to deploy from Travis.
 
-# Configure Travis for OpsWorks Deployment
+## Configure Travis for OpsWorks Deployment
 
 Travis uses .travis.yml file on the root of the repository to read configurations from. Here is how to configure this file for OpsWorks:
 
