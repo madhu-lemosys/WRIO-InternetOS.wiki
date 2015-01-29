@@ -8,6 +8,8 @@ http://www.smashingmagazine.com/2012/11/05/writing-fast-memory-efficient-javascr
 http://davidwalsh.name/fix-javascript-errors
 http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6633
 https://github.com/TuxedoJS/TuxedoJS  can be useful
+http://blog.andrewray.me/reactjs-for-stupid-people/
+http://blog.andrewray.me/flux-for-stupid-people/
 
 http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
 http://viget.com/extend/building-a-multi-step-registration-form-with-react
