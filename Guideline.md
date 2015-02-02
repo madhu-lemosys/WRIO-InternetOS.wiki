@@ -13,6 +13,7 @@ http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6
 http://blog.andrewray.me/reactjs-for-stupid-people/
 http://blog.andrewray.me/flux-for-stupid-people/
 http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
+https://egghead.io/lessons/react-react-in-7-minutes
 http://viget.com/extend/building-a-multi-step-registration-form-with-react
 http://blog.andrewray.me/flux-for-stupid-people/#comment-1819956843
 https://github.com/TuxedoJS/TuxedoJS can be useful
