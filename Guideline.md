@@ -10,6 +10,7 @@ http://davidwalsh.name/fix-javascript-errors
 http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6633
 
 # React and Flux
+http://www.letscodejavascript.com/v3/blog/2014/09/react_review
 http://blog.andrewray.me/reactjs-for-stupid-people/
 http://blog.andrewray.me/flux-for-stupid-people/
 http://blog.andrewray.me/flux-for-stupid-people/#comment-1819956843
