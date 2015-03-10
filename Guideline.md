@@ -20,6 +20,7 @@ http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
 https://egghead.io/lessons/react-react-in-7-minutes
 http://viget.com/extend/building-a-multi-step-registration-form-with-react
 https://github.com/TuxedoJS/TuxedoJS can be useful
+http://www.sitepoint.com/demystifying-react-components-state/
 
 # Javascript
 https://mathiasbynens.be/notes/javascript-benchmarking
