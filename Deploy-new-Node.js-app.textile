@@ -15,7 +15,7 @@ We have a directory structure in which predefined files which should be added to
 Use "gitignore" file to avoid un-necessary and configuration files pushing on server. Please add "config.json" file on your project and mention that file inside "gitignore" to prevent this file push on server.
 
 - config.json File
-This file contains data in JSON key-value pair. You can add any authentications or any secret that should ketpt inside server.
+This file contains data in JSON key-value pair. You can add any authentications or any secret that should kept inside server. Credentials must be encrypted.
 
 Create New App Node.js App
 
@@ -27,7 +27,7 @@ Create New App Node.js App
 4) Add config.json file in gitignore to avoid to push on the server.
 - Make sure that config.json must not be pushed on the server.
 5) Create or copy wrio_nconf.js.
-- This file contains default behaviour to read data from config.json
+- This file contains default behavior to read data from config.json
 
 Note:
-Please make sure that you have add “config.json” file into gitignore before pushing you code.
+Please make sure that you have add “config.json” file into gitignore before pushing your code.
