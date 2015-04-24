@@ -11,6 +11,7 @@ http://davidwalsh.name/fix-javascript-errors
 http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6633
 
 # React and Flux
+http://blog.risingstack.com/the-react-way-getting-started-tutorial/
 https://github.com/enaqx/awesome-react
 http://www.letscodejavascript.com/v3/blog/2014/09/react_review
 http://blog.andrewray.me/reactjs-for-stupid-people/
