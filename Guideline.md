@@ -13,6 +13,7 @@ http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6
 # React and Flux
 http://blog.risingstack.com/the-react-way-getting-started-tutorial/
 https://github.com/enaqx/awesome-react
+http://www.smashingmagazine.com/2015/04/21/react-to-the-future-with-isomorphic-apps/
 http://www.letscodejavascript.com/v3/blog/2014/09/react_review
 http://blog.andrewray.me/reactjs-for-stupid-people/
 http://blog.andrewray.me/flux-for-stupid-people/
