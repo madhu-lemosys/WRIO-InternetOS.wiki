@@ -24,6 +24,8 @@ http://aeflash.com/2015-02/react-tips-and-best-practices.html
 http://viget.com/extend/building-a-multi-step-registration-form-with-react
 https://github.com/TuxedoJS/TuxedoJS can be useful
 http://www.sitepoint.com/demystifying-react-components-state/
+http://blog.risingstack.com/the-react-js-way-flux-architecture-with-immutable-js/
+http://www.sitepoint.com/immutability-react/
 
 # Javascript
 https://mathiasbynens.be/notes/javascript-benchmarking
