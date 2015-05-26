@@ -1,4 +1,4 @@
-For WRIO Deploy on localhost.We need to follow following steps :
+To get the project up and running on localhost, do :
 
 1. We need to have wamp or xampp server on our machine.
 2. First download "Wrio-internetOs" Repository and default theme Repository.
