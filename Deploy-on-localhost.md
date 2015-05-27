@@ -5,4 +5,4 @@ To get the project up and running on localhost, do :
 3. Then put that folder in root of wamp or xampp.
 4. Then set the all js path according to repository folder.
 5. Then start the wamp server on our machine.and open the your project on localhost.
-6. Finish.   
+   
